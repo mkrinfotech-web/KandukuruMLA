@@ -13,8 +13,8 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final items = <_HomeItem>[
       _HomeItem(
-        title: 'ముక్కు ఉగ్గనరసింహా రెడ్డి',
-        onTap: () => _open(context, const LeaderDetailsPage(title: 'ముక్కు ఉగ్గనరసింహా రెడ్డి')),
+        title: 'ఇంటూరి నాగేశ్వరరావు',
+        onTap: () => _open(context, const LeaderDetailsPage(title: 'ఇంటూరి నాగేశ్వరరావు')),
       ),
       _HomeItem(
         title: 'ఈ రోజు ( ప్రత్యక్ష ప్రసారం )',
